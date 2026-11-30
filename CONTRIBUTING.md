@@ -2,8 +2,8 @@
 
 Contributions to this experimental datastore are welcome: synthetic regression
 cases, compatibility/recovery evidence, focused fixes and clearer docs.
-This repository is currently private; the MIT license does not change access
-permissions or establish production readiness.
+The repository is public and MIT-licensed; neither establishes production
+readiness.
 
 Read the [Code of Conduct](CODE_OF_CONDUCT.md). Coding agents must read
 [AGENTS.md](AGENTS.md) before editing. Contributors are accountable for all work,

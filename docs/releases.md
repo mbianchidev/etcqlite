@@ -74,7 +74,7 @@ The maintainer explicitly requested `.disabled_yaml` files instead of active
 reviewable templates, not running CI; no green check, billed-time reduction,
 signing, upload or platform qualification is claimed from linting them.
 
-Validation uses the private-repository `pull_request.types:
+Validation uses the `pull_request.types:
 [ready_for_review]` contract. Draft opens/pushes, initially-ready creation and
 later ready-PR commits do not emit that event. A new head needs a new explicitly
 authorized ready transition or a PR-aware manual validation against the exact

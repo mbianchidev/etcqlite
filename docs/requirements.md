@@ -7,7 +7,7 @@ Originally written 2026-10-29; readiness labels still require evidence.
 
 | ID | Requirement |
 | --- | --- |
-| R01 | Keep the repository private |
+| R01 | Superseded: the maintainer made the repository public; open-source readiness was reviewed on 2026-11-30 |
 | R02 | Implement the proposed contract end to end; this supersedes the initial documentation-only delivery restriction |
 | R03 | Keep GitHub Actions disabled; enabling any CI requires explicit authorization |
 | R04 | Implement an etcd replacement backed by SQLite |
