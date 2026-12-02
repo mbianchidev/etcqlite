@@ -8,13 +8,13 @@ older OS/toolchain compatibility remain separate qualification gates.
 
 ## Build from source
 
-Use authorized access to this still-private repository. Prerequisites are Git,
+Prerequisites are Git,
 Make, a C compiler, `protoc`, Rust/Cargo 1.99 or later, and Go 1.26 or later.
 Python 3.12 or later is needed for packaging/installing local development
 archives, not for running the installed native binaries.
 
 ```sh
-git clone git@github.com:mbianchidev/etcqlite.git
+git clone https://github.com/mbianchidev/etcqlite.git
 cd etcqlite
 make build
 target/release/etcqlite --version

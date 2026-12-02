@@ -2,12 +2,15 @@
 
 # Etcqlite
 
+[![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE.md)
+![Status: experimental](https://img.shields.io/badge/status-experimental-orange.svg)
+
 [Docs](docs/README.md) | [Issues](https://github.com/mbianchidev/etcqlite/issues/new/choose) | [Roadmap](docs/implementation-plan.md)
 
 An experimental etcd v3-compatible datastore backed by SQLite, with non-Raft
 clustered mode, native recovery tools and opt-in Porto/sql-not-so-lite
 integrations. It serves local datastore and compatibility experiments, not
-production workloads. This repository remains private.
+production workloads. It is open source under the MIT license.
 
 ## Contents
 
@@ -18,10 +21,12 @@ production workloads. This repository remains private.
 
 ## Quickstart
 
-With Rust >=1.99, Go >=1.26, a C compiler, protoc and Make, use a fresh directory
-and a free loopback port:
+With Git, Rust >=1.99, Go >=1.26, a C compiler, protoc and Make, use a fresh
+directory and a free loopback port:
 
 ```sh
+git clone https://github.com/mbianchidev/etcqlite.git
+cd etcqlite
 make build
 NODE="$(mktemp -d)/node"
 target/release/etcqlite init --data-dir "$NODE" --name local
@@ -87,7 +92,8 @@ templates intentionally use `.disabled_yaml`.
 
 ## Security
 
-Report vulnerabilities privately through [SECURITY.md](SECURITY.md).
+Report vulnerabilities privately as described in [SECURITY.md](SECURITY.md),
+never in public issues.
 General help follows [SUPPORT.md](SUPPORT.md); no support SLA is promised.
 
 ## License

@@ -16,10 +16,10 @@ published or supported production releases.
 
 ## Private reports
 
-Email **security@mb-consulting.dev**. The maintainer selected this private
-reporting channel; GitHub private vulnerability reporting is unavailable for
-this private repository. Do not put vulnerabilities or exploit details in
-public issues, PRs or discussions.
+Email **security@mb-consulting.dev**, or use GitHub
+[private vulnerability reporting](https://github.com/mbianchidev/etcqlite/security/advisories/new)
+(**Security > Report a vulnerability**). Do not put vulnerabilities or exploit
+details in public issues, PRs or discussions.
 
 Include affected commit/version/platform, impact, a minimal synthetic
 reproduction, relevant error text and any proposed mitigation. Do not send real
